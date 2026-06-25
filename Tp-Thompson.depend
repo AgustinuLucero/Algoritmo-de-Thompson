@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1782132129 source:c:\users\agusu\desktop\universidad\4to año\1er cuatrimestre\teoria de la computacion\trabajos practicos\tp-thompson\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"afnNoDet.c"
+	"afDet.c"
+	"parserAST.c"
+
+1782134786 c:\users\agusu\desktop\universidad\4to año\1er cuatrimestre\teoria de la computacion\trabajos practicos\tp-thompson\afnnodet.c
+	<stdio.h>
+	<stdlib.h>
+
+1782171338 c:\users\agusu\desktop\universidad\4to año\1er cuatrimestre\teoria de la computacion\trabajos practicos\tp-thompson\afdet.c
+	<stdio.h>
+	<stdlib.h>
+
+1782131813 c:\users\agusu\desktop\universidad\4to año\1er cuatrimestre\teoria de la computacion\trabajos practicos\tp-thompson\parserast.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
